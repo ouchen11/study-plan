@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#173a5e"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Study Plan: 0 to B1</title><style>@import url("https://fonts.googleapis.com/css2?family=Doto:wght@800&family=Poppins:wght@400;500;600&family=DM+Sans:wght@400;500;700&display=swap");
+body{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;background:#fff;color:#37352f;margin:0;line-height:1.5}
+.cover{height:110px;background:#f1ece4}main{max-width:760px;margin:auto;padding:0 20px 60px}.icon{font-size:64px;margin-top:-44px}
+h1{font-size:36px;margin:4px 0 12px}h3{margin:28px 0 8px;border-bottom:1px solid #e9e9e7;padding-bottom:6px}
+.call{background:#f7f6f3;border-radius:4px;padding:12px 14px;margin:12px 0}
+.card{display:flex;gap:10px;padding:6px 4px;border-radius:3px}.card:hover{background:#f1f1ef}.done b{text-decoration:line-through;color:#9b9a97}
+b{font-weight:500}small{color:#787774}input[type=checkbox]{width:16px;height:16px;margin-top:4px;accent-color:#3b6ee8}
+button,input,select,textarea{font:inherit;color:inherit;background:#fff;border:1px solid #e3e2e0;border-radius:4px;padding:4px 10px}
+button{cursor:pointer;border-color:transparent}button:hover{background:#efefed}button.on{background:#e9e9e7;font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}progress{width:100%;height:6px;accent-color:#3b6ee8}textarea{width:100%;box-sizing:border-box}
+details summary{cursor:pointer;color:#787774;margin:20px 0 6px}
+.grid{display:flex;flex-wrap:wrap;gap:10px}.box{flex:1;min-width:180px;border:1px solid #e9e9e7;border-radius:6px;padding:12px;text-align:center}
+.donut{width:90px;height:90px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center}.donut span{background:#fff;width:66px;height:66px;border-radius:50%;display:grid;place-items:center}
+.row{display:flex;gap:8px;align-items:center;text-align:left}.row span{flex:0 1 45%;min-width:24px}.row i{flex:1;height:8px;background:#e9e9e7;border-radius:4px}.row u{display:block;height:8px;background:#3b6ee8;border-radius:4px}
+body{background:#f4f2ff;color:#1f1b3a}.cover{height:150px;background:linear-gradient(135deg,#3b6ee8,#a78bfa);border-radius:0 0 32px 32px}
+.icon{width:76px;height:76px;line-height:76px;text-align:center;font-size:40px;background:#fff;border-radius:22px;margin-top:-38px;box-shadow:0 8px 20px #3b6ee833}
+h1{font-size:28px}h3{border:0;font-size:19px}.call{background:linear-gradient(135deg,#3b6ee8,#8b6cf8);color:#fff;border-radius:18px;font-weight:600}
+.card{background:#fff;border-radius:16px;padding:14px;margin:10px 0;box-shadow:0 4px 14px #3b6ee81a;border-left:5px solid #3b6ee8;align-items:flex-start}
+.card:hover{background:#fff;transform:translateY(-2px)}.card.done{background:#eefbf3;border-left-color:#22c55e}
+input[type=checkbox]{appearance:none;flex:none;width:24px;height:24px;padding:0;border:2px solid #3b6ee8;border-radius:50%;cursor:pointer}
+input[type=checkbox]:checked{background:#22c55e;border-color:#22c55e}input[type=checkbox]:checked:after{content:"✓";display:block;color:#fff;text-align:center;line-height:20px}
+button{border-radius:999px;background:#fff}button.on,#add{background:#3b6ee8;color:#fff}.box{background:#fff;border:0;border-radius:18px;box-shadow:0 4px 14px #3b6ee81a}
+.donut{background-color:#eee}.u,.row u{background:#3b6ee8}@media(max-width:480px){.card{flex-wrap:wrap}main{padding:0 12px 50px}}
+body{font-family:"DM Sans",Arial,sans-serif;background:#e8eef8;color:#0f1a3a}main{max-width:860px;padding:20px 14px 50px}
+h1{font-size:32px;line-height:1.15;font-weight:500}h1 em{font-style:normal;color:#3b6ee8}h2{margin:4px 0;font-weight:500}
+.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-top:10px}
+.hero{background:radial-gradient(circle at 100% 0,#d3e0fb 35%,#fff 36%);border-radius:28px;padding:20px}
+.badge{background:#ff7a1a;color:#fff;border-radius:99px;padding:4px 12px;font-size:13px}.clock{font:800 48px "Doto",monospace}
+.go{background:#0f1a3a;color:#fff;flex:1;padding:13px}.go:hover{background:#1d2b57}.later{background:#e8eef8;padding:13px 20px}
+.tiles{display:flex;gap:12px;margin-top:12px}.tiles>div{flex:1;background:#fff;border-radius:22px;padding:14px}.tiles .navy{background:#0f1a3a;color:#fff}
+.head{display:flex;justify-content:space-between;margin:4px}.card{border:2px solid transparent;border-radius:22px;align-items:center;flex-wrap:nowrap}
+.card.done{background:#fff}.card.next{border-color:#3b6ee8}.card input[type=checkbox]{order:3;width:34px;height:34px;border-color:#c9d4ea;margin:0}
+.card input[type=checkbox]:checked{background:#d4f552;border-color:#d4f552}.card input[type=checkbox]:checked:after{color:#0f1a3a;line-height:30px}
+.call{display:none}#add,button.on{background:#0f1a3a}
+html{background:#bcd5d6}body{font-family:Poppins,Arial,sans-serif;background:#fbfbf9;color:#14304f;max-width:520px;margin:auto;padding:0;min-height:100vh}
+main{padding:18px 16px 100px}h1{font-size:27px;font-weight:600}h1 em{color:#f5a552}.top{display:block}
+.hero{background:#173a5e;color:#fff;border-radius:26px}.hero small{color:#cfe0ee}.badge,.go,#add,button.on{background:#f5a552;color:#14304f}.go:hover{background:#ffb86b}.later{background:#2b4f74;color:#fff}
+.ring{float:right;width:84px;height:84px;border-radius:50%;display:grid;place-items:center}.ring span{width:64px;height:64px;border-radius:50%;background:#173a5e;display:grid;place-items:center;font-weight:600}
+#day{display:grid;grid-template-columns:1fr 1fr;gap:12px}#day .card{margin:0;background:#c5e0de;flex-direction:column;align-items:flex-start;position:relative;box-shadow:none;padding:14px 12px}
+#day .card.next{border-color:#f5a552}#day .card input[type=checkbox]{position:absolute;right:10px;bottom:12px;background-color:#fff}#day .card input[type=checkbox]:checked{background:#f5a552;border-color:#f5a552}
+#day .card:after{font-size:44px;content:"🗣️"}#day .card:nth-child(2):after{content:"📖"}#day .card:nth-child(3):after{content:"📊"}#day .card:nth-child(4):after{content:"🎧"}#day input[type=time]{width:100%;font-size:12px}
+.tiles>div{background:#c5e0de}.tiles .navy{background:#173a5e}.row u,.u{background:#f5a552}
+.cal{background:#173a5e;color:#fff;border-radius:26px;padding:16px;text-align:center}.cal .m{display:flex;justify-content:space-between;align-items:center}.cal button{background:none;color:#fff;font-size:22px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.days span{padding:6px 0;border-radius:99px;font-size:13px}.days .full{background:#c5e0de;color:#14304f}.days .part{box-shadow:inset 0 0 0 2px #c5e0de}.days .now{background:#f5a552;color:#14304f}
+nav{position:fixed;bottom:0;left:0;right:0;max-width:520px;margin:auto;display:flex;justify-content:space-around;align-items:center;background:#fff;padding:8px 0 calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px #173a5e1a;z-index:5}
+nav button{font-size:21px;filter:grayscale(1);opacity:.5}nav button.on{background:none;filter:none;opacity:1}nav .plus{filter:none;opacity:1;background:#f5a552;color:#fff;width:52px;height:52px;border-radius:50%;padding:0;font-size:28px}
+</style></head><body><main><small id="date"></small><h1>Your study journey<br>starts <em>Now</em></h1><small id="sync"></small>
+<div class="top"><div><div class="hero" id="info"></div><div class="tiles" id="tiles"></div></div>
+<div><div class="head"><b>Today’s tasks</b><small id="count"></small></div><div id="day"></div></div></div>
+<p>Start date <input type="date" id="s"></p><h3>📈 Progress</h3><div id="pr"></div><h3>🗂️ Full plan</h3><div class="bar" id="f"></div><div id="list"></div>
+<h3>📝 My own to-do</h3><div class="bar"><input id="n" placeholder="New task"><button id="add">Add</button></div><div id="own"></div>
+<details><summary>Backup or move my progress</summary><textarea id="bk" rows="4"></textarea><div class="bar"><button id="ex">Show backup</button><button id="im">Restore from box</button></div></details>
+<small>A1/A2/B1 are official language levels. For Excel and Power BI they mean beginner, elementary, intermediate.</small></main><script>
+const T=[["German", "A1", 1, 3, "Alphabet, pronunciation, greetings, numbers, introducing yourself", "DW Nicos Weg (free) A1"], ["German", "A1", 4, 7, "Present tense, articles, daily routine, shopping, time", "DW Nicos Weg (free) A1"], ["German", "A1", 8, 10, "A1 review and mock test", "Goethe A1 sample exam"], ["German", "A2", 11, 14, "Perfect tense, modal verbs, dative", "DW Nicos Weg (free) A2"], ["German", "A2", 15, 19, "Work, health, travel; subordinate clauses", "DW Nicos Weg (free) A2"], ["German", "A2", 20, 22, "A2 review and mock test", "Goethe A2 sample exam"], ["German", "B1", 23, 27, "Past tense, relative clauses, job and study topics", "DW Nicos Weg (free) B1"], ["German", "B1", 28, 33, "Passive, Konjunktiv II, opinions, writing emails", "DW Nicos Weg (free) B1"], ["German", "B1", 34, 40, "Practise reading, listening, writing, speaking; mock exams", "Goethe or telc B1 sample exams"], ["Excel", "A1", 1, 2, "Interface, data entry, formatting, saving, printing", "Microsoft Learn (free)"], ["Excel", "A1", 3, 4, "SUM, AVERAGE, MIN, MAX, COUNT; cell references", "Practice workbook"], ["Excel", "A2", 5, 6, "Sort, filter, tables, conditional formatting", "Microsoft Learn (free)"], ["Excel", "A2", 7, 8, "IF, COUNTIFS, SUMIFS, text and date functions", "Practice workbook"], ["Excel", "B1", 9, 10, "XLOOKUP, INDEX/MATCH, data validation", "Microsoft Learn (free)"], ["Excel", "B1", 11, 13, "PivotTables, charts, dashboard", "Microsoft Learn (free)"], ["Excel", "B1", 14, 16, "Power Query basics and final project", "Your own data"], ["Power BI", "A1", 17, 19, "Install Power BI Desktop, import data, first visuals", "Microsoft Learn (free)"], ["Power BI", "A2", 20, 23, "Clean data in Power Query, data model, relationships", "Microsoft Learn (free)"], ["Power BI", "B1", 24, 27, "DAX: measures, CALCULATE, time intelligence", "Microsoft Learn (free)"], ["Power BI", "B1", 28, 30, "Build and publish a report; final project", "PL-300 study guide"]],K="studyplan";let S={start:"2027-01-04",done:{},own:[]},tab="All";
+try{Object.assign(S,JSON.parse(localStorage.getItem(K))||{})}catch(e){}
+const $=i=>document.getElementById(i),save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}queue()};
+const day=n=>{const d=new Date((S.start||"2027-01-04")+"T12:00");d.setDate(d.getDate()+n);return d.toLocaleDateString("en-GB")};
+function card(text,sub,done,toggle,del){const c=document.createElement("label");c.className="card"+(done?" done":"");
+const x=document.createElement("input");x.type="checkbox";x.checked=done;x.onchange=()=>{toggle(x.checked);save();draw()};
+const v=document.createElement("div"),b=document.createElement("b"),m=document.createElement("small");v.style.flex=1;b.textContent=text;m.textContent=sub;v.append(b,document.createElement("br"),m);c.append(x,v);
+if(del){const q=document.createElement("button");q.textContent="Delete";q.onclick=()=>{del();save();draw()};c.append(q)}return c}
+const R=[["21:00", "German vocabulary review", 20], ["21:20", "German lesson (this week's task)", 60], ["22:30", "Excel / Power BI practice (this week's task)", 60], ["23:35", "German listening and speaking aloud", 25]];
+function daily(){S.days=S.days||{};S.times2=S.times2||{};const now=new Date(Date.now()-144e5),key=d=>d.toLocaleDateString("en-CA"),t=key(now);
+const diff=Math.round((new Date(t+"T12:00")-new Date(S.start+"T12:00"))/864e5),w=Math.max(1,Math.floor(diff/7)+1);
+const full=d=>R.every((r,i)=>(S.days[key(d)]||{})[i]);let n=0,d=new Date(now);if(!full(d))d.setDate(d.getDate()-1);while(full(d)){n++;d.setDate(d.getDate()-1)}
+$("info").textContent=`${now.toDateString()} · ${diff<0?"Plan starts soon, week 1 preview":"Week "+w} · 🔥 ${n} day streak`;$("day").innerHTML="";
+const task=g=>{const r=T.find(r=>g.includes(r[0])&&w>=r[2]&&w<=r[3]);return r?r[4]:"Review and practise"};
+const today=S.days[t]||{},time=i=>S.times2[i]||R[i][0],name=i=>R[i][1].replace(" (this week's task)",""),sub=i=>i==1?task(["German"]):i==2?task(["Excel","Power BI"]):R[i][2]+" minutes";
+const set=(i,v)=>{(S.days[t]=S.days[t]||{})[i]=v;save();draw()},open=R.map((r,i)=>i).filter(i=>!today[i]),next=open.find(i=>!skip[i])??open[0];
+const at=m=>{const[h,x]=m.split(":");return(h*60+ +x+1200)%1440},wait=next==null?0:at(time(next))-at(now.toTimeString().slice(0,5)===""?"0:0":new Date().toTimeString().slice(0,5));
+$("date").textContent=`Hi 👋 ${now.toDateString()} · ${diff<0?"week 1 preview":"week "+w}`;
+$("info").innerHTML=next==null?"<h2>All done for today 🎉</h2>":`<span class="badge">${wait>0?"In "+(wait>59?Math.floor(wait/60)+" h ":"")+wait%60+" min":"Now"}</span><div class="clock">${time(next)}</div><h2>${name(next)}</h2><small>${sub(next)}</small><div class="bar"><button class="go">✓ I did it</button><button class="later">Later</button></div>`;
+if(next!=null){$("info").querySelector(".go").onclick=()=>set(next,true);$("info").querySelector(".later").onclick=()=>{skip[next]=1;if(open.every(i=>skip[i]))skip={};draw()}}
+let wk=0;for(let k=0;k<7;k++){const x=new Date(now);x.setDate(x.getDate()-k);wk+=R.filter((r,i)=>(S.days[key(x)]||{})[i]).length}
+$("tiles").innerHTML=`<div>🔥 Streak<div class="clock">${n}</div>days</div><div class="navy">⚡ This week<div class="clock">${Math.round(100*wk/R.length/7)}%</div>last 7 days</div>`;
+$("count").textContent=`${R.length-open.length} of ${R.length} done`;$("day").innerHTML="";
+R.forEach((r,i)=>{const c=card(name(i),sub(i),!!today[i],v=>(S.days[t]=S.days[t]||{})[i]=v);if(i===next)c.classList.add("next");
+const h=document.createElement("input");h.type="time";h.value=time(i);h.onchange=()=>{S.times2[i]=h.value;save();draw()};c.children[1].append(document.createElement("br"),h);$("day").append(c)})}
+let skip={};
+const main=document.querySelector("main"),pages={home:[],cal:[],stats:[],plan:[]};let pg="home",cur="home",off=0;
+for(const el of [...main.children]){if(el.tagName=="H3"&&el.textContent.includes("Progress"))cur="stats";if(el.tagName=="H3"&&el.textContent.includes("Full plan"))cur="plan";pages[cur].push(el)}
+const calEl=document.createElement("div");main.append(calEl);pages.cal.push(calEl);
+const nav=document.createElement("nav");document.body.append(nav);
+function show(p){pg=p;for(const k in pages)pages[k].forEach(e=>e.style.display=k==p?"":"none");[...nav.children].forEach(b=>b.classList.toggle("on",b.dataset.p==p));scrollTo(0,0)}
+for(const[p,i,l]of[["home","🏠","Home"],["cal","📅","Calendar"],["add","+","Add task"],["stats","📊","Progress"],["plan","🗂️","Plan"]]){const b=document.createElement("button");b.textContent=i;b.ariaLabel=l;b.dataset.p=p;if(p=="add")b.className="plus";b.onclick=()=>{if(p=="add"){show("plan");$("n").scrollIntoView({block:"center"});$("n").focus()}else show(p)};nav.append(b)}
+function extra(){const boxes=[...$("day").querySelectorAll("input[type=checkbox]")],p=Math.round(100*boxes.filter(x=>x.checked).length/boxes.length);
+$("info").insertAdjacentHTML("afterbegin",`<div class="ring" style="background:conic-gradient(#f5a552 ${p}%,#2b4f74 0)"><span>${p}%</span></div>`);
+const now=new Date(Date.now()-144e5),m=new Date(now.getFullYear(),now.getMonth()+off,1),len=new Date(m.getFullYear(),m.getMonth()+1,0).getDate();
+let h=`<div class="cal"><div class="m"><button>‹</button><b>${m.toLocaleDateString("en-GB",{month:"long",year:"numeric"})}</b><button>›</button></div><div class="days">`+["Su","Mo","Tu","We","Th","Fr","Sa"].map(d=>`<span>${d}</span>`).join("")+"<span></span>".repeat(m.getDay());
+for(let d=1;d<=len;d++){const x=new Date(m.getFullYear(),m.getMonth(),d).toLocaleDateString("en-CA"),n=R.filter((r,i)=>((S.days||{})[x]||{})[i]).length;h+=`<span class="${x==now.toLocaleDateString("en-CA")?"now":n==R.length?"full":n?"part":""}">${d}</span>`}
+calEl.innerHTML=h+"</div></div><p><small>Filled day: everything done. Outlined day: partly done.</small></p>";const q=calEl.querySelectorAll("button");q[0].onclick=()=>{off--;draw()};q[1].onclick=()=>{off++;draw()};show0()}
+function show0(){for(const k in pages)pages[k].forEach(e=>e.style.display=k==pg?"":"none");[...nav.children].forEach(b=>b.classList.toggle("on",b.dataset.p==pg))}
+function draw(){daily();$("s").value=S.start;$("pr").innerHTML="";$("f").innerHTML="";$("list").innerHTML="";$("own").innerHTML="";
+const pct=(n,m)=>m?Math.round(100*n/m):0,bar=(l,n,m)=>`<div class="row"><span>${l}</span><i><u style="width:${pct(n,m)}%"></u></i><small>${n}/${m}</small></div>`;
+let h='<div class="grid">';for(const t of ["German","Excel","Power BI"]){const a=T.map((r,i)=>[r,i]).filter(([r])=>r[0]==t),n=a.filter(([r,i])=>S.done[i]).length,p=pct(n,a.length);
+h+=`<div class="box"><div class="donut" style="background:conic-gradient(#3b6ee8 ${p}%,#e9e9e7 0)"><span>${p}%</span></div><b>${t}</b>`;
+for(const l of ["A1","A2","B1"]){const x=a.filter(([r])=>r[1]==l);h+=bar(l,x.filter(([r,i])=>S.done[i]).length,x.length)}h+="</div>"}
+h+='</div><p><b>Daily activities, last 7 days</b></p>';R.forEach((r,i)=>{let n=0;for(let k=0;k<7;k++){const d=new Date(Date.now()-144e5);d.setDate(d.getDate()-k);if(((S.days||{})[d.toLocaleDateString("en-CA")]||{})[i])n++}h+=bar(r[1].replace(" (this week's task)",""),n,7)});$("pr").innerHTML=h;
+for(const t of ["All","German","Excel","Power BI"]){const b=document.createElement("button");b.textContent=t;b.className=t==tab?"on":"";b.onclick=()=>{tab=t;draw()};$("f").append(b)}
+T.forEach(([t,l,a,z,task,res],i)=>{if(tab=="All"||tab==t)$("list").append(card(task,`${t} ${l} | weeks ${a}-${z} | ${day((a-1)*7)} to ${day(z*7-1)} | ${res}`,!!S.done[i],v=>S.done[i]=v))});
+S.own.forEach((o,i)=>$("own").append(card(o.t,"My task",o.d,v=>o.d=v,()=>S.own.splice(i,1))));extra()}
+$("s").onchange=e=>{S.start=e.target.value||"2027-01-04";save();draw()};
+$("add").onclick=()=>{const t=$("n").value.trim();if(t){S.own.push({t,d:false});$("n").value="";save();draw()}};
+$("ex").onclick=()=>{$("bk").value=JSON.stringify(S);$("bk").select()};
+$("im").onclick=()=>{try{const o=JSON.parse($("bk").value);if(o.done&&o.own){S=o;save();draw()}}catch(e){$("bk").value="This backup text is not valid."}};
+const online=typeof google!="undefined"&&google.script;let timer,ver=0,busy=false;
+function status(m){$("sync").textContent=m}
+function queue(){if(!online)return;ver++;busy=true;status("Saving…");clearTimeout(timer);timer=setTimeout(()=>{const v=ver;
+google.script.run.withSuccessHandler(()=>{if(v==ver){busy=false;status("✅ Synced")}}).withFailureHandler(()=>{status("⚠️ Not saved, retrying");queue()}).push(JSON.stringify(S),T.map(r=>r[4]),R.length)},500)}
+function pull(){if(!online||busy)return;const v=ver;google.script.run.withSuccessHandler(j=>{if(v!=ver)return;const n=Object.assign({},S,JSON.parse(j));
+if(JSON.stringify(n)!=JSON.stringify(S)){S=n;draw()}status("✅ Synced")}).withFailureHandler(()=>status("⚠️ Offline")).pull(T.map(r=>r[4]))}
+draw();status(online?"Connecting…":"Saved in this browser only");pull();setInterval(pull,10000);
+</script></body></html>
